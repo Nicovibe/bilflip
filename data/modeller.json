@@ -1,23 +1,22 @@
 [
   {
-    "id": "toyotayari",
-    "merke": "toyota",
-    "navn": "Toyota Yaris Hybrid",
-    "sub": "2016–2016 · Active S m/ garanti, ny service, bremser og dekk",
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf N-Connecta",
+    "sub": "2022–2022 · 40KW",
     "score": 0,
-    "flipScore": 82,
-    "snittPris": 120000,
-    "minPris": 120000,
-    "maxPris": 120000,
-    "snittDager": 225,
+    "flipScore": 94,
+    "snittPris": 149532,
+    "minPris": 149532,
+    "maxPris": 149532,
+    "snittDager": 76,
     "antallAnnonser": 1,
     "prisEndring": 0,
     "prisData": [
-      239900,
-      239900,
-      239900,
-      239900,
-      239900
+      154532,
+      169000,
+      189800,
+      183453
     ],
     "volum": [
       1,
@@ -55,36 +54,653 @@
         "c": "g"
       }
     ],
-    "ai": "Toyota Yaris Hybrid — 1 annonser funnet.",
-    "avgBucketMedianPrivate": 160236,
-    "avgBucketMedianDealer": 189900,
-    "avgBucketP25Private": 160236,
-    "avgBucketP75Private": 160236,
-    "avgLowballTarget": 111600,
-    "avgLowballMargin": 48636,
-    "avgMedianMargin": 40236,
-    "avgCompCount": 0,
-    "avgCompSpreadPct": null,
+    "ai": "Nissan Leaf N-Connecta — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 185000,
+    "avgBucketMedianDealer": 188450,
+    "avgBucketP25Private": 169766,
+    "avgBucketP75Private": 194500,
+    "avgLowballTarget": 137569,
+    "avgLowballMargin": 47431,
+    "avgMedianMargin": 42526,
+    "avgCompCount": 25,
+    "avgCompSpreadPct": 17,
     "bucketCoverage": 1,
     "bucketDealerCoverage": 1,
-    "priceToBucketPct": 75,
+    "priceToBucketPct": 81,
     "underBucketShare": 100,
     "p25DealShare": 100,
-    "topCompConfidence": "low",
+    "topCompConfidence": "high",
     "confidenceBreakdown": {
-      "low": 1
+      "high": 1
     },
-    "primaryValuationSource": "bucket_private",
+    "primaryValuationSource": "comps_private",
     "valuationBreakdown": {
-      "bucket_private": 1
+      "comps_private": 1
     },
     "sellerMix": {
-      "private_likely": 1
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 94,
+    "bestMargin": 28961,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 97,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 68,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf 40kWh,",
+    "sub": "2021–2021 · Tekna, 360 kamera, skinnseter, Bose lydannlegg",
+    "score": 0,
+    "flipScore": 93,
+    "snittPris": 150000,
+    "minPris": 150000,
+    "maxPris": 150000,
+    "snittDager": 37,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      159129,
+      179600
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Nissan Leaf 40kWh, — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 224432,
+    "avgBucketMedianDealer": 184000,
+    "avgBucketP25Private": 203982,
+    "avgBucketP75Private": 234732,
+    "avgLowballTarget": 139500,
+    "avgLowballMargin": 84932,
+    "avgMedianMargin": 34000,
+    "avgCompCount": 18,
+    "avgCompSpreadPct": 10,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 67,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 93,
+    "bestMargin": 23455,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 78,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 60,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf 30KWH",
+    "sub": "2017–2017 · Diverse",
+    "score": 0,
+    "flipScore": 85,
+    "snittPris": 66000,
+    "minPris": 66000,
+    "maxPris": 66000,
+    "snittDager": 111,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      79900,
+      69900,
+      59900,
+      73700
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "God margin",
+        "c": "g"
+      },
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Nissan Leaf 30KWH — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 119532,
+    "avgBucketMedianDealer": 65000,
+    "avgBucketP25Private": 68532,
+    "avgBucketP75Private": 129495,
+    "avgLowballTarget": 60720,
+    "avgLowballMargin": 58812,
+    "avgMedianMargin": 52918,
+    "avgCompCount": 23,
+    "avgCompSpreadPct": 40,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 55,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 1
+    },
+    "sellerMix": {
+      "private": 1
     },
     "analysisBaseCount": 1,
     "cohortFilteredCount": 0,
-    "bestDealScore": 82,
-    "bestMargin": 29691,
+    "bestDealScore": 85,
+    "bestMargin": 37593,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 100,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 28,
+        "c": "#e8a020"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen Golf VIII",
+    "sub": "2022–2022 · 1,0 eTSI 110hk Life",
+    "score": 0,
+    "flipScore": 84,
+    "snittPris": 194532,
+    "minPris": 194532,
+    "maxPris": 194532,
+    "snittDager": 2,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      258900,
+      279000,
+      219532,
+      254511,
+      219000,
+      339000,
+      257507,
+      264380,
+      246766,
+      267450,
+      262633,
+      279000,
+      255883,
+      199000,
+      222532,
+      254266,
+      269900,
+      309000,
+      269716,
+      349000,
+      289000,
+      289000,
+      263000,
+      228532,
+      249495,
+      339000,
+      211950,
+      249600,
+      266644,
+      231723,
+      229000,
+      269900,
+      259900,
+      266767,
+      291160,
+      270844,
+      304450,
+      199532,
+      209990,
+      280027
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "God margin",
+        "c": "g"
+      },
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Volkswagen Golf VIII — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 369532,
+    "avgBucketMedianDealer": 249000,
+    "avgBucketP25Private": 332032,
+    "avgBucketP75Private": 407032,
+    "avgLowballTarget": 184805,
+    "avgLowballMargin": 184727,
+    "avgMedianMargin": 42616,
+    "avgCompCount": 7,
+    "avgCompSpreadPct": 15,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 53,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_dealer_min",
+    "valuationBreakdown": {
+      "comps_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 84,
+    "bestMargin": 32071,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 82,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 68,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "hyundaikon",
+    "merke": "hyundai",
+    "navn": "Hyundai Kona Premium",
+    "sub": "2021–2021 · LR",
+    "score": 0,
+    "flipScore": 81,
+    "snittPris": 189000,
+    "minPris": 189000,
+    "maxPris": 189000,
+    "snittDager": 1,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      339000,
+      388888,
+      341950,
+      395000,
+      377777,
+      358900,
+      329000,
+      367777,
+      359000,
+      359888,
+      349450,
+      310000,
+      359000,
+      319000,
+      293200,
+      380561,
+      315633,
+      249000,
+      247766,
+      300756
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Hyundai Kona Premium — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 239000,
+    "avgBucketMedianDealer": 225000,
+    "avgBucketP25Private": 231766,
+    "avgBucketP75Private": 248253,
+    "avgLowballTarget": 179550,
+    "avgLowballMargin": 59450,
+    "avgMedianMargin": 34641,
+    "avgCompCount": 12,
+    "avgCompSpreadPct": 9,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 79,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_dealer_min",
+    "valuationBreakdown": {
+      "comps_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 81,
+    "bestMargin": 24096,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 64,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 60,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen Golf VI",
+    "sub": "2011–2011 · 1,6 TDI 105hk Highline",
+    "score": 0,
+    "flipScore": 80,
+    "snittPris": 45951,
+    "minPris": 45951,
+    "maxPris": 45951,
+    "snittDager": 97,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      193950,
+      186021,
+      147237,
+      435000,
+      248506,
+      219000,
+      203513,
+      190276,
+      225062,
+      180178,
+      181079,
+      172468,
+      217971,
+      149892,
+      238339,
+      222967,
+      104721,
+      243130,
+      151825,
+      173522,
+      123446,
+      197550,
+      289811,
+      173355,
+      171344,
+      137062,
+      297177,
+      205723,
+      211625,
+      216032,
+      284450,
+      173366,
+      269300,
+      205358,
+      319716,
+      195000,
+      228083,
+      92400,
+      220693,
+      176783,
+      201773,
+      172421,
+      164116,
+      190833,
+      192304,
+      291160,
+      211466,
+      222933,
+      128237,
+      171948,
+      215347
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      }
+    ],
+    "ai": "Volkswagen Golf VI — 1 annonser funnet.",
+    "avgBucketMedianPrivate": null,
+    "avgBucketMedianDealer": 79000,
+    "avgBucketP25Private": null,
+    "avgBucketP75Private": null,
+    "avgLowballTarget": 41586,
+    "avgLowballMargin": 37414,
+    "avgMedianMargin": 33049,
+    "avgCompCount": 5,
+    "avgCompSpreadPct": 17,
+    "bucketCoverage": 0,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": null,
+    "underBucketShare": 100,
+    "p25DealShare": 0,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 0,
+    "bestDealScore": 80,
+    "bestMargin": 18004,
     "faktorer": [
       {
         "l": "Etterspørsel",
@@ -111,150 +727,275 @@
   {
     "id": "nissanleaf",
     "merke": "nissan",
-    "navn": "Nissan Leaf 62",
-    "sub": "2020–2020 · KWh",
-    "score": 75,
-    "flipScore": 69,
-    "snittPris": 139532,
-    "minPris": 139532,
-    "maxPris": 139532,
-    "snittDager": 225,
-    "antallAnnonser": 1,
+    "navn": "Nissan Leaf 39kWh",
+    "sub": "2023–2022 · Visia",
+    "score": 0,
+    "flipScore": 77,
+    "snittPris": 149019,
+    "minPris": 144532,
+    "maxPris": 153505,
+    "snittDager": 5,
+    "antallAnnonser": 2,
     "prisEndring": 0,
     "prisData": [
+      229000,
+      149900,
+      189000,
       179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      179000,
-      199000,
-      199000,
-      199000,
-      199000,
-      199000,
-      199000,
-      199000,
-      199000
+      165000,
+      181459
     ],
     "volum": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
     ],
     "tags": [
-      {
-        "t": "God margin",
-        "c": "g"
-      },
       {
         "t": "Lavt volum",
         "c": "a"
       },
       {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
         "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
         "c": "g"
       }
     ],
-    "ai": "Privat selger. Leaf 62 kWh 2020 med svært lav km (64k) og kun kosmetiske skader (bulk). Pris 139k er god under markedsverdi. Stort potensial.",
-    "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": 194000,
-    "avgBucketP25Private": null,
-    "avgBucketP75Private": null,
-    "avgLowballTarget": 128369,
-    "avgLowballMargin": 65631,
-    "avgMedianMargin": 41728,
-    "avgCompCount": 3,
-    "avgCompSpreadPct": 15,
-    "bucketCoverage": 0,
-    "bucketDealerCoverage": 1,
-    "priceToBucketPct": null,
+    "ai": "Nissan Leaf 39kWh — 2 annonser funnet.",
+    "avgBucketMedianPrivate": 179495,
+    "avgBucketMedianDealer": 188500,
+    "avgBucketP25Private": 164876,
+    "avgBucketP75Private": 212175,
+    "avgLowballTarget": 141568,
+    "avgLowballMargin": 37928,
+    "avgMedianMargin": 31593,
+    "avgCompCount": 25,
+    "avgCompSpreadPct": 23,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 83,
     "underBucketShare": 100,
-    "p25DealShare": 0,
-    "topCompConfidence": "low",
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
     "confidenceBreakdown": {
-      "low": 1
+      "high": 2
     },
-    "primaryValuationSource": "comps_dealer_min",
+    "primaryValuationSource": "comps_private",
     "valuationBreakdown": {
-      "comps_dealer_min": 1
+      "comps_private": 2
     },
     "sellerMix": {
-      "private_likely": 1
+      "private": 2
     },
-    "analysisBaseCount": 1,
-    "cohortFilteredCount": 0,
-    "bestDealScore": 69,
-    "bestMargin": 34183,
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 2,
+    "bestDealScore": 78,
+    "bestMargin": 17942,
     "faktorer": [
       {
         "l": "Etterspørsel",
-        "v": 80,
-        "c": "#3d9960"
+        "v": 5,
+        "c": "#e8a020"
       },
       {
         "l": "Prismargin",
-        "v": 100,
+        "v": 71,
         "c": "#3d9960"
       },
       {
         "l": "Likviditet",
-        "v": 15,
+        "v": 30,
         "c": "#e8a020"
       },
       {
         "l": "Batteririsiko",
-        "v": 52,
-        "c": "#e8a020"
+        "v": 76,
+        "c": "#3d9960"
       }
     ]
   },
   {
     "id": "toyotarav4",
     "merke": "toyota",
-    "navn": "Toyota RAV4 Plug-in",
-    "sub": "2022–2022 · Hybrid PHEV AWD-i Executive, Bitone, Panorama toppmodell",
-    "score": 65,
-    "flipScore": 66,
-    "snittPris": 469532,
-    "minPris": 469532,
-    "maxPris": 469532,
-    "snittDager": 225,
+    "navn": "Toyota RAV4 PHEV",
+    "sub": "2021–2021 · AWD-i Executive",
+    "score": 0,
+    "flipScore": 74,
+    "snittPris": 384482,
+    "minPris": 364532,
+    "maxPris": 404431,
+    "snittDager": 30,
+    "antallAnnonser": 2,
+    "prisEndring": 0,
+    "prisData": [
+      494000,
+      490000,
+      499000,
+      390000,
+      539000,
+      453000,
+      459000,
+      527000,
+      447900,
+      459900,
+      421500,
+      429000,
+      429000,
+      461950,
+      409000,
+      424450,
+      449000,
+      449000,
+      479000,
+      439000,
+      475000,
+      429000,
+      444000,
+      549000,
+      429450,
+      442633,
+      469300,
+      446475,
+      431091,
+      440286,
+      499505,
+      406266,
+      415667,
+      432750,
+      444917,
+      499000,
+      394266,
+      463750,
+      441725,
+      454148,
+      424323,
+      449165,
+      409000,
+      452650
+    ],
+    "volum": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Toyota RAV4 PHEV — 2 annonser funnet.",
+    "avgBucketMedianPrivate": 450374,
+    "avgBucketMedianDealer": 448000,
+    "avgBucketP25Private": 414177,
+    "avgBucketP75Private": 459819,
+    "avgLowballTarget": 361612,
+    "avgLowballMargin": 88762,
+    "avgMedianMargin": 30565,
+    "avgCompCount": 16,
+    "avgCompSpreadPct": 7,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 85,
+    "underBucketShare": 100,
+    "p25DealShare": 50,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 2
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1,
+      "comps_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 2
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 2,
+    "bestDealScore": 94,
+    "bestMargin": 36923,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 24,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 30,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 60,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "hyundaikon",
+    "merke": "hyundai",
+    "navn": "Hyundai Kona Long",
+    "sub": "2021–2021 · Range |Cruise|R.kam|App|Navi|HUD",
+    "score": 0,
+    "flipScore": 74,
+    "snittPris": 185000,
+    "minPris": 185000,
+    "maxPris": 185000,
+    "snittDager": 13,
     "antallAnnonser": 1,
     "prisEndring": 0,
     "prisData": [
-      432450,
-      489900,
-      457450,
-      489900,
-      489900,
-      489900,
-      489900,
-      489900,
-      489900,
-      489900,
-      489900
+      299000,
+      299000,
+      342505,
+      337505,
+      339000,
+      329900,
+      288384
     ],
     "volum": [
       1,
@@ -284,16 +1025,16 @@
         "c": "g"
       }
     ],
-    "ai": "Toyota RAV4 PHEV Executive toppmodell med lav km og 12 mnd garanti igjen. Prisen er høy (469 532 kr), men dette er en ettertraktet modell. Markedsverdi er høy, men marginen blir moderat.",
+    "ai": "Hyundai Kona Long — 1 annonser funnet.",
     "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": 544000,
+    "avgBucketMedianDealer": 247000,
     "avgBucketP25Private": null,
     "avgBucketP75Private": null,
-    "avgLowballTarget": 436665,
-    "avgLowballMargin": 107335,
-    "avgMedianMargin": 52466,
-    "avgCompCount": 16,
-    "avgCompSpreadPct": 10,
+    "avgLowballTarget": 173900,
+    "avgLowballMargin": 73100,
+    "avgMedianMargin": 46280,
+    "avgCompCount": 6,
+    "avgCompSpreadPct": 8,
     "bucketCoverage": 0,
     "bucketDealerCoverage": 1,
     "priceToBucketPct": null,
@@ -308,119 +1049,22 @@
       "comps_dealer_min": 1
     },
     "sellerMix": {
-      "unknown": 1
-    },
-    "analysisBaseCount": 1,
-    "cohortFilteredCount": 1,
-    "bestDealScore": 66,
-    "bestMargin": 38501,
-    "faktorer": [
-      {
-        "l": "Etterspørsel",
-        "v": 70,
-        "c": "#3d9960"
-      },
-      {
-        "l": "Prismargin",
-        "v": 41,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Likviditet",
-        "v": 15,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Batteririsiko",
-        "v": 68,
-        "c": "#3d9960"
-      }
-    ]
-  },
-  {
-    "id": "volkswagen",
-    "merke": "volkswagen",
-    "navn": "Volkswagen ID.3 1st",
-    "sub": "2021–2021 · Plus Pro 204hk, 1 eier",
-    "score": 88,
-    "flipScore": 63,
-    "snittPris": 189532,
-    "minPris": 189532,
-    "maxPris": 189532,
-    "snittDager": 225,
-    "antallAnnonser": 1,
-    "prisEndring": 0,
-    "prisData": [
-      189532
-    ],
-    "volum": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-    ],
-    "tags": [
-      {
-        "t": "Lavt volum",
-        "c": "a"
-      },
-      {
-        "t": "Høy score",
-        "c": "g"
-      },
-      {
-        "t": "Sterk medianmargin",
-        "c": "g"
-      }
-    ],
-    "ai": "VW ID.3 1st Plus Pro til 189 532 kr privat. Kun 56 639 km, 1 eier, garasjebilt. Veldig god pris. Tilsvarende selges for 230-250 000 kr hos forhandler. Svært god margin, populær elbil.",
-    "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": 215000,
-    "avgBucketP25Private": null,
-    "avgBucketP75Private": null,
-    "avgLowballTarget": 176265,
-    "avgLowballMargin": 38735,
-    "avgMedianMargin": 25468,
-    "avgCompCount": 1,
-    "avgCompSpreadPct": 0,
-    "bucketCoverage": 0,
-    "bucketDealerCoverage": 1,
-    "priceToBucketPct": null,
-    "underBucketShare": 100,
-    "p25DealShare": 0,
-    "topCompConfidence": "low",
-    "confidenceBreakdown": {
-      "low": 1
-    },
-    "primaryValuationSource": "bucket_dealer",
-    "valuationBreakdown": {
-      "bucket_dealer": 1
-    },
-    "sellerMix": {
-      "private_likely": 1
+      "private": 1
     },
     "analysisBaseCount": 1,
     "cohortFilteredCount": 0,
-    "bestDealScore": 63,
-    "bestMargin": 17923,
+    "bestDealScore": 74,
+    "bestMargin": 31975,
     "faktorer": [
       {
         "l": "Etterspørsel",
-        "v": 93,
-        "c": "#3d9960"
+        "v": 5,
+        "c": "#e8a020"
       },
       {
         "l": "Prismargin",
-        "v": 47,
-        "c": "#e8a020"
+        "v": 86,
+        "c": "#3d9960"
       },
       {
         "l": "Likviditet",
@@ -435,20 +1079,226 @@
     ]
   },
   {
-    "id": "volkswagen",
-    "merke": "volkswagen",
-    "navn": "Volkswagen Golf-Serie 2020",
-    "sub": "2020–2020 · ∙ 57 000 km ∙ El ∙ 229 km rekkevidde",
-    "score": 85,
-    "flipScore": 63,
-    "snittPris": 139532,
-    "minPris": 139532,
-    "maxPris": 139532,
-    "snittDager": 225,
+    "id": "hyundaiion",
+    "merke": "hyundai",
+    "navn": "Hyundai Ioniq 5",
+    "sub": "2022–2022 · LR AWD Premium",
+    "score": 0,
+    "flipScore": 73,
+    "snittPris": 281266,
+    "minPris": 274532,
+    "maxPris": 288000,
+    "snittDager": 2,
+    "antallAnnonser": 2,
+    "prisEndring": 0,
+    "prisData": [
+      433200,
+      326950,
+      333423,
+      339900,
+      447597,
+      384086,
+      426340,
+      366534,
+      375063,
+      364990,
+      389716,
+      373176,
+      339318,
+      398337,
+      382271,
+      355461,
+      336189,
+      344800,
+      331826,
+      385925,
+      315808,
+      396670,
+      420800,
+      386764,
+      454945,
+      311979,
+      411212,
+      347080,
+      374538,
+      347950,
+      392500,
+      315672,
+      289450,
+      365333,
+      436233,
+      390358,
+      344192,
+      349296,
+      364450,
+      366983,
+      371849,
+      374381,
+      376834,
+      266122,
+      336608,
+      342933,
+      396657,
+      359260,
+      379053,
+      332133,
+      347177,
+      309140,
+      382827
+    ],
+    "volum": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Hyundai Ioniq 5 — 2 annonser funnet.",
+    "avgBucketMedianPrivate": 332624,
+    "avgBucketMedianDealer": 320950,
+    "avgBucketP25Private": 306532,
+    "avgBucketP75Private": 364140,
+    "avgLowballTarget": 265763,
+    "avgLowballMargin": 66862,
+    "avgMedianMargin": 39886,
+    "avgCompCount": 16,
+    "avgCompSpreadPct": 18,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 85,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 2
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 1,
+      "bucket_private_min": 1
+    },
+    "sellerMix": {
+      "private": 2
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 75,
+    "bestMargin": 21911,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 40,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 30,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 68,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "toyotarav4",
+    "merke": "toyota",
+    "navn": "Toyota RAV4",
+    "sub": "2023–2023 · Diverse",
+    "score": 0,
+    "flipScore": 73,
+    "snittPris": 331505,
+    "minPris": 331505,
+    "maxPris": 331505,
+    "snittDager": 53,
     "antallAnnonser": 1,
     "prisEndring": 0,
     "prisData": [
-      139532
+      433843,
+      474260,
+      418704,
+      435861,
+      459913,
+      432887,
+      435055,
+      463957,
+      451783,
+      418367,
+      329583,
+      462431,
+      428708,
+      426797,
+      406485,
+      435394,
+      317511,
+      324216,
+      419447,
+      415773,
+      440205,
+      426520,
+      427387,
+      435985,
+      377556,
+      369296,
+      426382,
+      428060,
+      457126,
+      456746,
+      439642,
+      385844,
+      508225,
+      419659,
+      429111,
+      419859,
+      429029,
+      431228,
+      357756,
+      411372,
+      423005,
+      412181,
+      423129,
+      402715,
+      393731,
+      408816,
+      387978,
+      419924,
+      418141,
+      406229,
+      391160,
+      410408,
+      435885
     ],
     "volum": [
       1,
@@ -474,45 +1324,53 @@
         "c": "a"
       },
       {
-        "t": "Høy score",
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
         "c": "g"
       }
     ],
-    "ai": "Svært godt kjøp fra privatperson. Lav km for årsmodell, full Møller-service og mobilitetsgaranti. Ingen kjente feil. Prisen er 30-40k under markedsverdi for en tilsvarende Golf elbil hos forhandler.",
-    "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": null,
-    "avgBucketP25Private": null,
-    "avgBucketP75Private": null,
-    "avgLowballTarget": 129765,
-    "avgLowballMargin": -129765,
-    "avgMedianMargin": null,
-    "avgCompCount": 0,
-    "avgCompSpreadPct": null,
-    "bucketCoverage": 0,
-    "bucketDealerCoverage": 0,
-    "priceToBucketPct": null,
-    "underBucketShare": 0,
-    "p25DealShare": 0,
-    "topCompConfidence": "low",
+    "ai": "Toyota RAV4 — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 433516,
+    "avgBucketMedianDealer": 479000,
+    "avgBucketP25Private": 400274,
+    "avgBucketP75Private": 453254,
+    "avgLowballTarget": 308300,
+    "avgLowballMargin": 125216,
+    "avgMedianMargin": 102011,
+    "avgCompCount": 18,
+    "avgCompSpreadPct": 17,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 76,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
     "confidenceBreakdown": {
-      "low": 1
+      "high": 1
     },
-    "primaryValuationSource": "ai_fallback",
+    "primaryValuationSource": "bucket_private_min",
     "valuationBreakdown": {
-      "ai_fallback": 1
+      "bucket_private_min": 1
     },
     "sellerMix": {
-      "private_likely": 1
+      "auction": 1
     },
     "analysisBaseCount": 1,
     "cohortFilteredCount": 0,
-    "bestDealScore": 63,
-    "bestMargin": 31923,
+    "bestDealScore": 73,
+    "bestMargin": 71566,
     "faktorer": [
       {
         "l": "Etterspørsel",
-        "v": 90,
-        "c": "#3d9960"
+        "v": 5,
+        "c": "#e8a020"
       },
       {
         "l": "Prismargin",
@@ -526,87 +1384,943 @@
       },
       {
         "l": "Batteririsiko",
-        "v": 52,
+        "v": 76,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "hyundaikon",
+    "merke": "hyundai",
+    "navn": "Hyundai Kona Hyundai",
+    "sub": "2022–2022 · Kona Long Range Premium 2022/Facelift/H.feste",
+    "score": 0,
+    "flipScore": 72,
+    "snittPris": 204532,
+    "minPris": 204532,
+    "maxPris": 204532,
+    "snittDager": 4,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      229000,
+      219900,
+      209900,
+      276505,
+      228990
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "God margin",
+        "c": "g"
+      },
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      }
+    ],
+    "ai": "Hyundai Kona Hyundai — 1 annonser funnet.",
+    "avgBucketMedianPrivate": null,
+    "avgBucketMedianDealer": 248500,
+    "avgBucketP25Private": null,
+    "avgBucketP75Private": null,
+    "avgLowballTarget": 194305,
+    "avgLowballMargin": 54195,
+    "avgMedianMargin": 43968,
+    "avgCompCount": 0,
+    "avgCompSpreadPct": null,
+    "bucketCoverage": 0,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": null,
+    "underBucketShare": 100,
+    "p25DealShare": 0,
+    "topCompConfidence": "low",
+    "confidenceBreakdown": {
+      "low": 1
+    },
+    "primaryValuationSource": "bucket_dealer",
+    "valuationBreakdown": {
+      "bucket_dealer": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 0,
+    "bestDealScore": 72,
+    "bestMargin": 36423,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 89,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 68,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf Nissan",
+    "sub": "2023–2023 · Leaf 40 Wh",
+    "score": 0,
+    "flipScore": 70,
+    "snittPris": 155505,
+    "minPris": 155505,
+    "maxPris": 155505,
+    "snittDager": 3,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      329900,
+      266505,
+      207471
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Nissan Leaf Nissan — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 179495,
+    "avgBucketMedianDealer": 188500,
+    "avgBucketP25Private": 164376,
+    "avgBucketP75Private": 212175,
+    "avgLowballTarget": 147730,
+    "avgLowballMargin": 31765,
+    "avgMedianMargin": 23714,
+    "avgCompCount": 25,
+    "avgCompSpreadPct": 25,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 87,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 70,
+    "bestMargin": 13169,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 42,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 76,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "teslamodel",
+    "merke": "tesla",
+    "navn": "Tesla Model 3",
+    "sub": "2023–2025 · Long Range AWD | 2023 | GRATIS omregistrering",
+    "score": 0,
+    "flipScore": 69,
+    "snittPris": 296007,
+    "minPris": 214532,
+    "maxPris": 387505,
+    "snittDager": 36,
+    "antallAnnonser": 13,
+    "prisEndring": 0,
+    "prisData": [
+      363904,
+      367081,
+      341589,
+      370051,
+      371919,
+      355869,
+      386609,
+      312465,
+      335346,
+      322182,
+      338004,
+      387660,
+      349141,
+      342566,
+      374631,
+      353262,
+      370768,
+      329330,
+      305046,
+      363404,
+      377836,
+      363044,
+      347182,
+      336493,
+      325445,
+      344692,
+      338444,
+      374339,
+      332084,
+      372050,
+      320150,
+      377237,
+      328662,
+      362683,
+      344731,
+      351250,
+      379322,
+      339257,
+      346739,
+      359074,
+      334810,
+      356708,
+      363069,
+      363323,
+      325749,
+      344683,
+      333134,
+      352264,
+      327118,
+      350358,
+      319378,
+      311958,
+      332778
+    ],
+    "volum": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "tags": [
+      {
+        "t": "Høyt volum",
+        "c": "b"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Tesla Model 3 — 13 annonser funnet.",
+    "avgBucketMedianPrivate": 340459,
+    "avgBucketMedianDealer": 335804,
+    "avgBucketP25Private": 321791,
+    "avgBucketP75Private": 356007,
+    "avgLowballTarget": 280001,
+    "avgLowballMargin": 60458,
+    "avgMedianMargin": 22489,
+    "avgCompCount": 13,
+    "avgCompSpreadPct": 11,
+    "bucketCoverage": 8,
+    "bucketDealerCoverage": 8,
+    "priceToBucketPct": 87,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 8
+    },
+    "primaryValuationSource": "comps_dealer_min",
+    "valuationBreakdown": {
+      "comps_private": 3,
+      "comps_dealer_min": 5
+    },
+    "sellerMix": {
+      "private": 13
+    },
+    "analysisBaseCount": 8,
+    "cohortFilteredCount": 8,
+    "bestDealScore": 91,
+    "bestMargin": 34889,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 17,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 100,
+        "c": "#1f5fa6"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 68,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "toyotayari",
+    "merke": "toyota",
+    "navn": "Toyota Yaris Cross",
+    "sub": "2023–2023 · 1,5 Hybrid AWD-i Active EU-OK 2029",
+    "score": 0,
+    "flipScore": 68,
+    "snittPris": 243752,
+    "minPris": 187505,
+    "maxPris": 299999,
+    "snittDager": 119,
+    "antallAnnonser": 2,
+    "prisEndring": 0,
+    "prisData": [
+      333295,
+      357253,
+      320376,
+      366113,
+      355944,
+      371338,
+      341813,
+      353679,
+      351542,
+      309000,
+      340613,
+      325956,
+      336633,
+      339527,
+      347271,
+      370800,
+      352588,
+      348883,
+      316922,
+      345942,
+      334089,
+      361500,
+      341500,
+      353893,
+      355646,
+      341107,
+      350606,
+      333971,
+      299000,
+      307811,
+      330523,
+      349297,
+      341063,
+      349806,
+      340553,
+      357826,
+      333543,
+      334847,
+      337696,
+      335323,
+      332333,
+      343433,
+      329746,
+      339767,
+      329291,
+      329738,
+      345088,
+      340469,
+      350380,
+      338689
+    ],
+    "volum": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Toyota Yaris Cross — 2 annonser funnet.",
+    "avgBucketMedianPrivate": 279871,
+    "avgBucketMedianDealer": 314000,
+    "avgBucketP25Private": 279378,
+    "avgBucketP75Private": 289495,
+    "avgLowballTarget": 226315,
+    "avgLowballMargin": 53556,
+    "avgMedianMargin": 36119,
+    "avgCompCount": 24,
+    "avgCompSpreadPct": 11,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 87,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 2
+    },
+    "primaryValuationSource": "bucket_private_min",
+    "valuationBreakdown": {
+      "bucket_private_min": 2
+    },
+    "sellerMix": {
+      "private": 1,
+      "auction": 1
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 78,
+    "bestMargin": 5961,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 32,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 30,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 76,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "toyotayari",
+    "merke": "toyota",
+    "navn": "Toyota Yaris Hybrid",
+    "sub": "2016–2016 · Diverse",
+    "score": 0,
+    "flipScore": 68,
+    "snittPris": 113236,
+    "minPris": 113236,
+    "maxPris": 113236,
+    "snittDager": 4,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      228000,
+      153900,
+      179000,
+      144900,
+      175000,
+      239000,
+      309900,
+      164900,
+      129990,
+      172000,
+      134000,
+      225000,
+      259900,
+      193909,
+      142633,
+      161500,
+      219000,
+      204750,
+      134900,
+      157500,
+      191675,
+      109000,
+      162933,
+      254900,
+      177962
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Toyota Yaris Hybrid — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 143236,
+    "avgBucketMedianDealer": 145900,
+    "avgBucketP25Private": 123471,
+    "avgBucketP75Private": 152281,
+    "avgLowballTarget": 107574,
+    "avgLowballMargin": 35662,
+    "avgMedianMargin": 17562,
+    "avgCompCount": 6,
+    "avgCompSpreadPct": 8,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 79,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_dealer_min",
+    "valuationBreakdown": {
+      "comps_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 68,
+    "bestMargin": 10017,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 44,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 20,
         "c": "#e8a020"
       }
     ]
   },
   {
-    "id": "hyundaiion",
-    "merke": "hyundai",
-    "navn": "Hyundai Ioniq 5",
-    "sub": "2025–2022 · RWD",
-    "score": 68,
-    "flipScore": 60,
-    "snittPris": 316021,
-    "minPris": 254532,
-    "maxPris": 399000,
-    "snittDager": 225,
-    "antallAnnonser": 3,
-    "prisEndring": 19550,
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf Nordic",
+    "sub": "2017–2017 · 30kWh",
+    "score": 0,
+    "flipScore": 67,
+    "snittPris": 72532,
+    "minPris": 72532,
+    "maxPris": 72532,
+    "snittDager": 1,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
     "prisData": [
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      549000,
-      549000,
-      549000,
-      464000,
-      464000,
-      549000,
-      443950,
-      443950,
-      443950,
-      443950,
-      443950,
-      399900,
-      429267,
-      429267,
-      429267,
-      429267,
-      394425,
-      394425,
-      419450,
-      419450,
-      419450,
+      72532
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "God margin",
+        "c": "g"
+      },
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      }
+    ],
+    "ai": "Nissan Leaf Nordic — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 119532,
+    "avgBucketMedianDealer": 65000,
+    "avgBucketP25Private": 65266,
+    "avgBucketP75Private": 129495,
+    "avgLowballTarget": 65266,
+    "avgLowballMargin": 54266,
+    "avgMedianMargin": 42471,
+    "avgCompCount": 21,
+    "avgCompSpreadPct": 30,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 61,
+    "underBucketShare": 100,
+    "p25DealShare": 0,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 67,
+    "bestMargin": 27746,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 100,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 28,
+        "c": "#e8a020"
+      }
+    ]
+  },
+  {
+    "id": "teslamodel",
+    "merke": "tesla",
+    "navn": "Tesla Model Y",
+    "sub": "2024–2021 · LR AWD, EAP, Acc Boost, Quicksilver, LAV KM",
+    "score": 0,
+    "flipScore": 66,
+    "snittPris": 366720,
+    "minPris": 294532,
+    "maxPris": 542505,
+    "snittDager": 26,
+    "antallAnnonser": 28,
+    "prisEndring": 0,
+    "prisData": [
+      396592,
+      408968,
+      421517,
+      444161,
+      421499,
+      404938,
+      416293,
+      395967,
+      397933,
+      423580,
+      409008,
+      413469,
+      413132,
+      423082,
+      411903,
+      403825,
+      421986,
+      404197,
+      446374,
+      421324,
+      407114,
+      409581,
+      417017,
+      401782,
+      402034,
+      412262,
+      414157,
+      405536,
+      395325,
+      415240,
+      399106,
+      413849,
+      405322,
+      410840,
+      420482,
+      425279,
+      415027,
+      412524,
+      403248,
+      402116,
+      400681,
+      414383,
+      412647,
+      423445,
+      410967,
+      416639,
+      419824,
+      414824,
+      406914,
+      387300,
+      431090,
+      401180,
+      403199
+    ],
+    "volum": [
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28
+    ],
+    "tags": [
+      {
+        "t": "God margin",
+        "c": "g"
+      },
+      {
+        "t": "Høyt volum",
+        "c": "b"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Tesla Model Y — 28 annonser funnet.",
+    "avgBucketMedianPrivate": 399422,
+    "avgBucketMedianDealer": 402498,
+    "avgBucketP25Private": 381339,
+    "avgBucketP75Private": 414393,
+    "avgLowballTarget": 345128,
+    "avgLowballMargin": 54294,
+    "avgMedianMargin": 37783,
+    "avgCompCount": 21,
+    "avgCompSpreadPct": 9,
+    "bucketCoverage": 13,
+    "bucketDealerCoverage": 13,
+    "priceToBucketPct": 92,
+    "underBucketShare": 100,
+    "p25DealShare": 69,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 13
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 12,
+      "comps_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 28
+    },
+    "analysisBaseCount": 13,
+    "cohortFilteredCount": 13,
+    "bestDealScore": 100,
+    "bestMargin": 77407,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 34,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 100,
+        "c": "#1f5fa6"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 76,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen ID.4 Pro",
+    "sub": "2025–2026 · 4Motion 77kWh 286hk",
+    "score": 0,
+    "flipScore": 65,
+    "snittPris": 457455,
+    "minPris": 437505,
+    "maxPris": 477405,
+    "snittDager": 16,
+    "antallAnnonser": 3,
+    "prisEndring": 0,
+    "prisData": [
+      522333,
+      279000,
+      494900,
+      478900,
+      420467,
+      514600,
+      489000,
+      496329,
+      369900,
+      521300,
+      494750,
+      499900,
+      299800,
+      497400,
+      464450,
+      364950,
+      489900,
+      499900,
+      496500,
+      429650,
+      472000,
+      474450,
+      488909,
+      457720,
+      426643,
+      469745,
+      436430,
       319000,
-      419450,
-      385967,
-      385967,
-      385967,
-      385967,
-      419450,
-      419450,
-      419450,
-      419450,
-      419450,
-      549000,
-      549000,
-      549000,
-      549000,
-      549000,
-      509000,
-      529000,
-      529000,
-      529000,
-      529000,
-      452753,
-      549000,
-      549000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000,
-      439000
+      484850,
+      489267,
+      434583,
+      469189,
+      410925,
+      404900,
+      439990,
+      481340,
+      437183
     ],
     "volum": [
       3,
@@ -624,12 +2338,613 @@
     ],
     "tags": [
       {
-        "t": "God margin",
+        "t": "Under bucket",
         "c": "g"
       },
       {
-        "t": "Pris opp",
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Volkswagen ID.4 Pro — 3 annonser funnet.",
+    "avgBucketMedianPrivate": 499978,
+    "avgBucketMedianDealer": 479450,
+    "avgBucketP25Private": 478717,
+    "avgBucketP75Private": 521239,
+    "avgLowballTarget": 434583,
+    "avgLowballMargin": 65396,
+    "avgMedianMargin": 17047,
+    "avgCompCount": 7,
+    "avgCompSpreadPct": 5,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 91,
+    "underBucketShare": 100,
+    "p25DealShare": 50,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 2
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1,
+      "bucket_private_min": 1
+    },
+    "sellerMix": {
+      "private": 3
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 2,
+    "bestDealScore": 77,
+    "bestMargin": 13950,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 9,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 45,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 84,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf Garanti",
+    "sub": "2022–2022 · / EU 2028 / CarPlay / Rattvarme m.m.",
+    "score": 0,
+    "flipScore": 65,
+    "snittPris": 167999,
+    "minPris": 167999,
+    "maxPris": 167999,
+    "snittDager": 59,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      184532,
+      174999,
+      167999
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
         "c": "a"
+      }
+    ],
+    "ai": "Nissan Leaf Garanti — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 179495,
+    "avgBucketMedianDealer": 188500,
+    "avgBucketP25Private": 155005,
+    "avgBucketP75Private": 212175,
+    "avgLowballTarget": 153719,
+    "avgLowballMargin": 25776,
+    "avgMedianMargin": 14047,
+    "avgCompCount": 25,
+    "avgCompSpreadPct": 20,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 94,
+    "underBucketShare": 100,
+    "p25DealShare": 0,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 65,
+    "bestMargin": 3502,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 10,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 68,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen e-Golf VII",
+    "sub": "2018–2020 · Egolf-136hk-Varmepumpe-Ryggekamera-Ledlys-Lav kilometer",
+    "score": 0,
+    "flipScore": 63,
+    "snittPris": 126754,
+    "minPris": 99975,
+    "maxPris": 153532,
+    "snittDager": 1,
+    "antallAnnonser": 2,
+    "prisEndring": 0,
+    "prisData": [
+      112144,
+      154482,
+      92811,
+      134655,
+      133367,
+      149021,
+      164990,
+      89900,
+      155511,
+      144216,
+      80000,
+      134266,
+      114188,
+      146381,
+      147991,
+      126491,
+      134355,
+      152573,
+      152266,
+      131467,
+      146266,
+      129688,
+      139900,
+      144495,
+      156748,
+      151624,
+      149879,
+      125511,
+      126548,
+      148465,
+      126837,
+      147811,
+      115180,
+      159716,
+      149782,
+      147464,
+      135729,
+      143158,
+      159326,
+      129664,
+      129656,
+      136200,
+      151193,
+      152199,
+      139405,
+      141220,
+      139098,
+      142688,
+      142400,
+      148380,
+      135619,
+      136581
+    ],
+    "volum": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Volkswagen e-Golf VII — 2 annonser funnet.",
+    "avgBucketMedianPrivate": 142133,
+    "avgBucketMedianDealer": 144450,
+    "avgBucketP25Private": 136333,
+    "avgBucketP75Private": 145971,
+    "avgLowballTarget": 116188,
+    "avgLowballMargin": 25946,
+    "avgMedianMargin": 24390,
+    "avgCompCount": 16,
+    "avgCompSpreadPct": 11,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 89,
+    "underBucketShare": 100,
+    "p25DealShare": 50,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 2
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 2
+    },
+    "sellerMix": {
+      "private": 2
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 79,
+    "bestMargin": 24712,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 54,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 30,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 44,
+        "c": "#e8a020"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen ID.3 Pro",
+    "sub": "2023–2021 · Limited 58 kWh 204hk",
+    "score": 0,
+    "flipScore": 62,
+    "snittPris": 217032,
+    "minPris": 199532,
+    "maxPris": 234532,
+    "snittDager": 36,
+    "antallAnnonser": 3,
+    "prisEndring": 0,
+    "prisData": [
+      219000,
+      229000,
+      299000,
+      299000,
+      279000,
+      289000,
+      259450,
+      272405,
+      275532,
+      238900,
+      319900,
+      286233,
+      299000,
+      259532,
+      276203,
+      331267,
+      305320,
+      289000,
+      315925,
+      302933,
+      294300,
+      296267,
+      339900,
+      303628,
+      314354,
+      279253,
+      286621,
+      311425,
+      331300,
+      315667,
+      289900,
+      239000,
+      309600,
+      290035
+    ],
+    "volum": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "tags": [
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Volkswagen ID.3 Pro — 3 annonser funnet.",
+    "avgBucketMedianPrivate": 246266,
+    "avgBucketMedianDealer": 240950,
+    "avgBucketP25Private": 234768,
+    "avgBucketP75Private": 254241,
+    "avgLowballTarget": 201079,
+    "avgLowballMargin": 45188,
+    "avgMedianMargin": 14528,
+    "avgCompCount": 18,
+    "avgCompSpreadPct": 10,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 88,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 2
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1,
+      "comps_private_thin_min": 1
+    },
+    "sellerMix": {
+      "private": 3
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 2,
+    "bestDealScore": 74,
+    "bestMargin": 3423,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 9,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 45,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 68,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "toyotayari",
+    "merke": "toyota",
+    "navn": "Toyota Yaris 1,5",
+    "sub": "2018–2018 · Hybrid Active e-CVT aut",
+    "score": 0,
+    "flipScore": 62,
+    "snittPris": 135000,
+    "minPris": 135000,
+    "maxPris": 135000,
+    "snittDager": 108,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      274000,
+      294000,
+      198000,
+      164900,
+      205300,
+      188900,
+      252633,
+      213500,
+      345667,
+      309000,
+      269000,
+      175000,
+      157568,
+      238667,
+      169900,
+      265333,
+      259079,
+      243000,
+      268500,
+      163236,
+      281190,
+      349000,
+      289000,
+      231333,
+      299000,
+      289000,
+      253975,
+      289000,
+      145000,
+      284000,
+      208160,
+      285000,
+      229000,
+      299000,
+      289000,
+      240568,
+      241067
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Toyota Yaris 1,5 — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 155562,
+    "avgBucketMedianDealer": 159000,
+    "avgBucketP25Private": 152281,
+    "avgBucketP75Private": 158899,
+    "avgLowballTarget": 124200,
+    "avgLowballMargin": 31362,
+    "avgMedianMargin": 14998,
+    "avgCompCount": 20,
+    "avgCompSpreadPct": 11,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 87,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 0,
+    "bestDealScore": 62,
+    "bestMargin": 3013,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 11,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 36,
+        "c": "#e8a020"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen ID.3 Pure",
+    "sub": "2021–2021 · Performance Style",
+    "score": 0,
+    "flipScore": 60,
+    "snittPris": 164532,
+    "minPris": 164532,
+    "maxPris": 164532,
+    "snittDager": 5,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      279000,
+      279900,
+      189900,
+      269000,
+      299000,
+      289450,
+      299000,
+      179900,
+      260052
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
       },
       {
         "t": "Sterk medianmargin",
@@ -640,49 +2955,826 @@
         "c": "g"
       }
     ],
-    "ai": "Hyundai Ioniq 5 Long Range 2025 til 399 000 kr fra privatperson. Nypris var 543 900 kr. Selger oppgir liten bulk på bakdør. Realistisk markedsverdi er 430-450 000 kr etter klargjøring. God margin.",
-    "avgBucketMedianPrivate": 302776,
-    "avgBucketMedianDealer": 392617,
-    "avgBucketP25Private": 299904,
-    "avgBucketP75Private": 305647,
-    "avgLowballTarget": 291588,
-    "avgLowballMargin": 93246,
-    "avgMedianMargin": 67486,
-    "avgCompCount": 2,
-    "avgCompSpreadPct": 10,
-    "bucketCoverage": 2,
-    "bucketDealerCoverage": 3,
-    "priceToBucketPct": 104,
+    "ai": "Volkswagen ID.3 Pure — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 209266,
+    "avgBucketMedianDealer": 194450,
+    "avgBucketP25Private": 192032,
+    "avgBucketP75Private": 247637,
+    "avgLowballTarget": 156305,
+    "avgLowballMargin": 52961,
+    "avgMedianMargin": 29918,
+    "avgCompCount": 7,
+    "avgCompSpreadPct": 12,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 79,
     "underBucketShare": 100,
-    "p25DealShare": 67,
-    "topCompConfidence": "low",
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
     "confidenceBreakdown": {
-      "low": 2,
-      "medium": 1
+      "high": 1
     },
-    "primaryValuationSource": "bucket_dealer",
+    "primaryValuationSource": "bucket_dealer_min",
     "valuationBreakdown": {
-      "bucket_dealer": 1,
-      "comps_private_thin_min": 1,
-      "bucket_private_min": 1
+      "bucket_dealer_min": 1
     },
     "sellerMix": {
-      "private_likely": 2,
-      "unknown": 1
+      "private": 1
     },
-    "analysisBaseCount": 3,
-    "cohortFilteredCount": 0,
-    "bestDealScore": 73,
-    "bestMargin": 136385,
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 60,
+    "bestMargin": 5773,
     "faktorer": [
       {
         "l": "Etterspørsel",
-        "v": 73,
-        "c": "#3d9960"
+        "v": 5,
+        "c": "#e8a020"
       },
       {
         "l": "Prismargin",
-        "v": 88,
+        "v": 18,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 60,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "toyotarav4",
+    "merke": "toyota",
+    "navn": "Toyota RAV4 Executive/Relax",
+    "sub": "2020–2020 · garanti/Panorama/JBL/360°/Skinn/Norsk",
+    "score": 0,
+    "flipScore": 60,
+    "snittPris": 379532,
+    "minPris": 379532,
+    "maxPris": 379532,
+    "snittDager": 34,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      379532
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      }
+    ],
+    "ai": "Toyota RAV4 Executive/Relax — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 389532,
+    "avgBucketMedianDealer": 399000,
+    "avgBucketP25Private": 364532,
+    "avgBucketP75Private": 434532,
+    "avgLowballTarget": 356760,
+    "avgLowballMargin": 32772,
+    "avgMedianMargin": 10000,
+    "avgCompCount": 5,
+    "avgCompSpreadPct": 5,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 97,
+    "underBucketShare": 100,
+    "p25DealShare": 0,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "bucket_private_min",
+    "valuationBreakdown": {
+      "bucket_private_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 60,
+    "bestMargin": 2455,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 3,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 52,
+        "c": "#e8a020"
+      }
+    ]
+  },
+  {
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf 62kWh",
+    "sub": "2021–2021 · e+ N-Connecta",
+    "score": 0,
+    "flipScore": 58,
+    "snittPris": 154532,
+    "minPris": 154532,
+    "maxPris": 154532,
+    "snittDager": 13,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      189000,
+      184532,
+      254532,
+      194900,
+      189900,
+      199800,
+      219266,
+      168900,
+      207000,
+      209000,
+      252333,
+      204691
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Nissan Leaf 62kWh — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 185000,
+    "avgBucketMedianDealer": 167500,
+    "avgBucketP25Private": 167266,
+    "avgBucketP75Private": 194500,
+    "avgLowballTarget": 146805,
+    "avgLowballMargin": 38195,
+    "avgMedianMargin": 12968,
+    "avgCompCount": 25,
+    "avgCompSpreadPct": 16,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 84,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 0,
+    "bestDealScore": 58,
+    "bestMargin": 5423,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 18,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 60,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen Golf VII",
+    "sub": "2014–2014 · 1,4 TSI 122hk Highline",
+    "score": 0,
+    "flipScore": 57,
+    "snittPris": 79000,
+    "minPris": 79000,
+    "maxPris": 79000,
+    "snittDager": 4,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      193950,
+      186021,
+      189884,
+      435000,
+      248506,
+      219000,
+      233227,
+      190276,
+      225062,
+      228589,
+      181079,
+      193889,
+      217971,
+      194118,
+      232686,
+      297000,
+      122647,
+      243130,
+      151825,
+      214692,
+      145281,
+      197550,
+      289811,
+      173355,
+      279266,
+      152603,
+      213766,
+      205723,
+      224857,
+      216032,
+      119900,
+      214507,
+      269300,
+      205358,
+      319716,
+      195000,
+      228083,
+      119900,
+      220693,
+      189323,
+      201773,
+      172421,
+      164116,
+      190833,
+      206354,
+      291160,
+      211466,
+      304450,
+      199532,
+      171948,
+      226502
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Volkswagen Golf VII — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 123237,
+    "avgBucketMedianDealer": 109000,
+    "avgBucketP25Private": 117590,
+    "avgBucketP75Private": 128885,
+    "avgLowballTarget": 75050,
+    "avgLowballMargin": 48187,
+    "avgMedianMargin": 19524,
+    "avgCompCount": 7,
+    "avgCompSpreadPct": 37,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 64,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "comps_dealer_min",
+    "valuationBreakdown": {
+      "comps_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 57,
+    "bestMargin": 8979,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 57,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 20,
+        "c": "#e8a020"
+      }
+    ]
+  },
+  {
+    "id": "toyotayari",
+    "merke": "toyota",
+    "navn": "Toyota Yaris 1.5",
+    "sub": "2018–2018 · Active Go Hybrid",
+    "score": 0,
+    "flipScore": 55,
+    "snittPris": 143236,
+    "minPris": 143236,
+    "maxPris": 143236,
+    "snittDager": 1,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      279900,
+      159990,
+      349000,
+      349000,
+      129999,
+      169990,
+      127999,
+      198000,
+      143236,
+      179900,
+      270211,
+      228236,
+      174450,
+      249000,
+      211124
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Toyota Yaris 1.5 — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 156118,
+    "avgBucketMedianDealer": 165000,
+    "avgBucketP25Private": 152486,
+    "avgBucketP75Private": 162177,
+    "avgLowballTarget": 136074,
+    "avgLowballMargin": 20044,
+    "avgMedianMargin": 12882,
+    "avgCompCount": 7,
+    "avgCompSpreadPct": 10,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 92,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 1
+    },
+    "primaryValuationSource": "bucket_private_min",
+    "valuationBreakdown": {
+      "bucket_private_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 1,
+    "bestDealScore": 55,
+    "bestMargin": 2337,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 8,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 36,
+        "c": "#e8a020"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen",
+    "merke": "volkswagen",
+    "navn": "Volkswagen ID.3 1st",
+    "sub": "2021–2021 · PRO 150 KW",
+    "score": 0,
+    "flipScore": 55,
+    "snittPris": 199532,
+    "minPris": 199532,
+    "maxPris": 199532,
+    "snittDager": 6,
+    "antallAnnonser": 1,
+    "prisEndring": 0,
+    "prisData": [
+      234532,
+      204532,
+      199532,
+      219532,
+      189532,
+      214900,
+      194900,
+      213893
+    ],
+    "volum": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tags": [
+      {
+        "t": "God margin",
+        "c": "g"
+      },
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Volkswagen ID.3 1st — 1 annonser funnet.",
+    "avgBucketMedianPrivate": 247005,
+    "avgBucketMedianDealer": 239750,
+    "avgBucketP25Private": 240769,
+    "avgBucketP75Private": 260269,
+    "avgLowballTarget": 189555,
+    "avgLowballMargin": 57450,
+    "avgMedianMargin": 40218,
+    "avgCompCount": 1,
+    "avgCompSpreadPct": 0,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 1,
+    "priceToBucketPct": 81,
+    "underBucketShare": 100,
+    "p25DealShare": 100,
+    "topCompConfidence": "low",
+    "confidenceBreakdown": {
+      "low": 1
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 1
+    },
+    "analysisBaseCount": 1,
+    "cohortFilteredCount": 0,
+    "bestDealScore": 55,
+    "bestMargin": 25493,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 64,
+        "c": "#3d9960"
+      },
+      {
+        "l": "Likviditet",
+        "v": 15,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 60,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "nissanleaf",
+    "merke": "nissan",
+    "navn": "Nissan Leaf 40kWh",
+    "sub": "2018–2023 · Launch Edition",
+    "score": 0,
+    "flipScore": 52,
+    "snittPris": 154761,
+    "minPris": 119532,
+    "maxPris": 189990,
+    "snittDager": 9,
+    "antallAnnonser": 2,
+    "prisEndring": 0,
+    "prisData": [
+      129999,
+      219000,
+      149990,
+      164900,
+      168000,
+      204900,
+      199000,
+      124532,
+      179000,
+      159800,
+      164916,
+      199900,
+      169450,
+      145000,
+      149999,
+      186900,
+      189900,
+      169000,
+      159129,
+      160868
+    ],
+    "volum": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "tags": [
+      {
+        "t": "Lavt volum",
+        "c": "a"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Nissan Leaf 40kWh — 2 annonser funnet.",
+    "avgBucketMedianPrivate": 166991,
+    "avgBucketMedianDealer": 168950,
+    "avgBucketP25Private": 152322,
+    "avgBucketP75Private": 183424,
+    "avgLowballTarget": 144352,
+    "avgLowballMargin": 22639,
+    "avgMedianMargin": 9491,
+    "avgCompCount": 15,
+    "avgCompSpreadPct": 15,
+    "bucketCoverage": 2,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 93,
+    "underBucketShare": 100,
+    "p25DealShare": 50,
+    "topCompConfidence": "high",
+    "confidenceBreakdown": {
+      "high": 2
+    },
+    "primaryValuationSource": "comps_private",
+    "valuationBreakdown": {
+      "comps_private": 1,
+      "bucket_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 2
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 2,
+    "bestDealScore": 54,
+    "bestMargin": 1526,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 6,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Likviditet",
+        "v": 30,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Batteririsiko",
+        "v": 60,
+        "c": "#3d9960"
+      }
+    ]
+  },
+  {
+    "id": "toyotayari",
+    "merke": "toyota",
+    "navn": "Toyota Yaris 1,0",
+    "sub": "2004–2008 · Sol MMT",
+    "score": 0,
+    "flipScore": 51,
+    "snittPris": 40971,
+    "minPris": 24942,
+    "maxPris": 57000,
+    "snittDager": 21,
+    "antallAnnonser": 3,
+    "prisEndring": 0,
+    "prisData": [
+      68900,
+      16900,
+      40436
+    ],
+    "volum": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "tags": [
+      {
+        "t": "Under bucket",
+        "c": "g"
+      },
+      {
+        "t": "Sterk medianmargin",
+        "c": "g"
+      },
+      {
+        "t": "Mange under p25",
+        "c": "g"
+      }
+    ],
+    "ai": "Toyota Yaris 1,0 — 3 annonser funnet.",
+    "avgBucketMedianPrivate": 94500,
+    "avgBucketMedianDealer": 68225,
+    "avgBucketP25Private": 87250,
+    "avgBucketP75Private": 101750,
+    "avgLowballTarget": 38923,
+    "avgLowballMargin": 40553,
+    "avgMedianMargin": 25149,
+    "avgCompCount": 8,
+    "avgCompSpreadPct": 38,
+    "bucketCoverage": 1,
+    "bucketDealerCoverage": 2,
+    "priceToBucketPct": 43,
+    "underBucketShare": 100,
+    "p25DealShare": 50,
+    "topCompConfidence": "medium",
+    "confidenceBreakdown": {
+      "medium": 2
+    },
+    "primaryValuationSource": "bucket_dealer_min",
+    "valuationBreakdown": {
+      "bucket_dealer_min": 1,
+      "comps_dealer_min": 1
+    },
+    "sellerMix": {
+      "private": 2,
+      "unknown": 1
+    },
+    "analysisBaseCount": 2,
+    "cohortFilteredCount": 2,
+    "bestDealScore": 66,
+    "bestMargin": 36005,
+    "faktorer": [
+      {
+        "l": "Etterspørsel",
+        "v": 5,
+        "c": "#e8a020"
+      },
+      {
+        "l": "Prismargin",
+        "v": 100,
         "c": "#3d9960"
       },
       {
@@ -692,664 +3784,7 @@
       },
       {
         "l": "Batteririsiko",
-        "v": 76,
-        "c": "#3d9960"
-      }
-    ]
-  },
-  {
-    "id": "bilde1av",
-    "merke": "bilde",
-    "navn": "Bilde 1 av",
-    "sub": "2023–2022 · 9 Hyundai Kona",
-    "score": 0,
-    "flipScore": 59,
-    "snittPris": 261123,
-    "minPris": 19900,
-    "maxPris": 479800,
-    "snittDager": 13,
-    "antallAnnonser": 474,
-    "prisEndring": -6506,
-    "prisData": [
-      351826,
-      320964,
-      352256,
-      338405,
-      353224,
-      353657,
-      317112,
-      352734,
-      353434,
-      352326,
-      381129,
-      352545,
-      353132,
-      346677,
-      353634,
-      354910,
-      353792,
-      342600,
-      361926,
-      354691,
-      343716,
-      353389,
-      337329,
-      354873,
-      342704,
-      354584,
-      354441,
-      331699,
-      356276,
-      355741,
-      331999,
-      356403,
-      355341,
-      356032,
-      331544,
-      355484,
-      344013,
-      355284,
-      319831,
-      356633,
-      355260,
-      355413,
-      342134,
-      355954,
-      317036,
-      357307,
-      355007,
-      355442,
-      329529,
-      356351,
-      354640,
-      353612,
-      319647,
-      352637,
-      352155,
-      330710,
-      353218,
-      335500,
-      355148,
-      333882,
-      353505,
-      352783,
-      344898,
-      353351,
-      329791,
-      355525,
-      325159,
-      352113,
-      351973,
-      352506,
-      353218,
-      338246,
-      353580,
-      348585,
-      352974,
-      351807,
-      351546,
-      350457,
-      348461,
-      348273,
-      348381,
-      348001,
-      313129,
-      348492,
-      325726,
-      347624,
-      347023,
-      346999
-    ],
-    "volum": [
-      474,
-      474,
-      474,
-      474,
-      474,
-      474,
-      474,
-      474,
-      474,
-      474,
-      474,
-      474
-    ],
-    "tags": [
-      {
-        "t": "God margin",
-        "c": "g"
-      },
-      {
-        "t": "Høyt volum",
-        "c": "b"
-      },
-      {
-        "t": "Pris ned",
-        "c": "g"
-      },
-      {
-        "t": "Under bucket",
-        "c": "g"
-      },
-      {
-        "t": "Sterk medianmargin",
-        "c": "g"
-      },
-      {
-        "t": "Mange under p25",
-        "c": "g"
-      }
-    ],
-    "ai": "Bilde 1 av — 474 annonser funnet.",
-    "avgBucketMedianPrivate": 361273,
-    "avgBucketMedianDealer": 355713,
-    "avgBucketP25Private": 298667,
-    "avgBucketP75Private": 394172,
-    "avgLowballTarget": 243124,
-    "avgLowballMargin": 118149,
-    "avgMedianMargin": 70354,
-    "avgCompCount": 25,
-    "avgCompSpreadPct": 30,
-    "bucketCoverage": 419,
-    "bucketDealerCoverage": 419,
-    "priceToBucketPct": 72,
-    "underBucketShare": 100,
-    "p25DealShare": 72,
-    "topCompConfidence": "high",
-    "confidenceBreakdown": {
-      "high": 366,
-      "medium": 53
-    },
-    "primaryValuationSource": "comps_dealer_min",
-    "valuationBreakdown": {
-      "bucket_private_min": 80,
-      "bucket_dealer_min": 122,
-      "comps_dealer_min": 129,
-      "comps_private_min": 58,
-      "comps_private_thin_min": 30
-    },
-    "sellerMix": {
-      "private_likely": 81,
-      "unknown": 391,
-      "auction": 2
-    },
-    "analysisBaseCount": 419,
-    "cohortFilteredCount": 419,
-    "bestDealScore": 100,
-    "bestMargin": 120487,
-    "faktorer": [
-      {
-        "l": "Etterspørsel",
-        "v": 5,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Prismargin",
-        "v": 100,
-        "c": "#3d9960"
-      },
-      {
-        "l": "Likviditet",
-        "v": 100,
-        "c": "#1f5fa6"
-      },
-      {
-        "l": "Batteririsiko",
-        "v": 76,
-        "c": "#3d9960"
-      }
-    ]
-  },
-  {
-    "id": "teslamodel",
-    "merke": "tesla",
-    "navn": "Tesla Model Y",
-    "sub": "2021–2023 · Long Range AWD, hengerfeste, nye sommerdekk",
-    "score": 75,
-    "flipScore": 57,
-    "snittPris": 364914,
-    "minPris": 319532,
-    "maxPris": 399000,
-    "snittDager": 233,
-    "antallAnnonser": 9,
-    "prisEndring": -2870,
-    "prisData": [
-      542435,
-      408505,
-      522203,
-      544942,
-      544942,
-      519102,
-      517421,
-      509301,
-      509301,
-      509301,
-      430000,
-      509301,
-      479326,
-      479326,
-      505802,
-      539900,
-      502468,
-      466253,
-      539900,
-      466253,
-      466253,
-      466253,
-      432505,
-      463753,
-      472478,
-      457468,
-      457468,
-      457468,
-      457468,
-      421253,
-      421253,
-      421253,
-      420670,
-      400667,
-      435250,
-      435250,
-      446700,
-      442505,
-      433500,
-      435301,
-      419401,
-      419401,
-      419401,
-      419401,
-      425483,
-      549900,
-      438967,
-      425384,
-      437505,
-      422051,
-      399900,
-      401667,
-      399900,
-      401225,
-      401225,
-      384132,
-      384132,
-      364132,
-      424930,
-      424930,
-      424930,
-      419930,
-      412423,
-      445239,
-      445239,
-      423728,
-      442005,
-      436097,
-      436097,
-      436097,
-      436097
-    ],
-    "volum": [
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9,
-      9
-    ],
-    "tags": [
-      {
-        "t": "Høyt volum",
-        "c": "b"
-      },
-      {
-        "t": "Mange under p25",
-        "c": "g"
-      }
-    ],
-    "ai": "Tesla Model Y LR 2021 med 75k km og hengerfeste. Prisen 319.532kr er god for en Long Range med hvit interiør. Tilsvarende biler selges for 340-360k hos forhandlere. God margin mulig.",
-    "avgBucketMedianPrivate": 392682,
-    "avgBucketMedianDealer": 408630,
-    "avgBucketP25Private": 385596,
-    "avgBucketP75Private": 399168,
-    "avgLowballTarget": 339370,
-    "avgLowballMargin": 53312,
-    "avgMedianMargin": 21414,
-    "avgCompCount": 6,
-    "avgCompSpreadPct": 8,
-    "bucketCoverage": 5,
-    "bucketDealerCoverage": 5,
-    "priceToBucketPct": 93,
-    "underBucketShare": 100,
-    "p25DealShare": 100,
-    "topCompConfidence": "high",
-    "confidenceBreakdown": {
-      "high": 3,
-      "medium": 2
-    },
-    "primaryValuationSource": "comps_private_min",
-    "valuationBreakdown": {
-      "comps_private_min": 3,
-      "bucket_dealer_min": 1,
-      "comps_dealer_min": 1
-    },
-    "sellerMix": {
-      "private_likely": 4,
-      "unknown": 5
-    },
-    "analysisBaseCount": 5,
-    "cohortFilteredCount": 5,
-    "bestDealScore": 82,
-    "bestMargin": 18348,
-    "faktorer": [
-      {
-        "l": "Etterspørsel",
-        "v": 80,
-        "c": "#3d9960"
-      },
-      {
-        "l": "Prismargin",
-        "v": 14,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Likviditet",
-        "v": 100,
-        "c": "#1f5fa6"
-      },
-      {
-        "l": "Batteririsiko",
-        "v": 68,
-        "c": "#3d9960"
-      }
-    ]
-  },
-  {
-    "id": "toyotarav4",
-    "merke": "toyota",
-    "navn": "Toyota RAV4 PHEV",
-    "sub": "2022–2022 · AWD-i Active Tech",
-    "score": 0,
-    "flipScore": 53,
-    "snittPris": 399900,
-    "minPris": 399900,
-    "maxPris": 399900,
-    "snittDager": 3,
-    "antallAnnonser": 1,
-    "prisEndring": -29820,
-    "prisData": [
-      522333,
-      522333,
-      459000,
-      506500,
-      506500,
-      506500,
-      506500,
-      506500,
-      506500,
-      506500,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      459000,
-      491000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      499000,
-      486500,
-      486500,
-      486500,
-      486500,
-      486500,
-      486500,
-      399900,
-      486500,
-      469180,
-      469180
-    ],
-    "volum": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-    ],
-    "tags": [
-      {
-        "t": "God margin",
-        "c": "g"
-      },
-      {
-        "t": "Lavt volum",
-        "c": "a"
-      },
-      {
-        "t": "Pris ned",
-        "c": "g"
-      },
-      {
-        "t": "Sterk medianmargin",
-        "c": "g"
-      }
-    ],
-    "ai": "Toyota RAV4 PHEV — 1 annonser funnet.",
-    "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": 449000,
-    "avgBucketP25Private": null,
-    "avgBucketP75Private": null,
-    "avgLowballTarget": 379905,
-    "avgLowballMargin": 69095,
-    "avgMedianMargin": 49100,
-    "avgCompCount": 6,
-    "avgCompSpreadPct": 17,
-    "bucketCoverage": 0,
-    "bucketDealerCoverage": 1,
-    "priceToBucketPct": null,
-    "underBucketShare": 100,
-    "p25DealShare": 0,
-    "topCompConfidence": "medium",
-    "confidenceBreakdown": {
-      "medium": 1
-    },
-    "primaryValuationSource": "bucket_dealer_min",
-    "valuationBreakdown": {
-      "bucket_dealer_min": 1
-    },
-    "sellerMix": {
-      "unknown": 1
-    },
-    "analysisBaseCount": 1,
-    "cohortFilteredCount": 1,
-    "bestDealScore": 53,
-    "bestMargin": 41555,
-    "faktorer": [
-      {
-        "l": "Etterspørsel",
-        "v": 5,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Prismargin",
-        "v": 52,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Likviditet",
-        "v": 15,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Batteririsiko",
-        "v": 68,
-        "c": "#3d9960"
-      }
-    ]
-  },
-  {
-    "id": "teslamodel",
-    "merke": "tesla",
-    "navn": "Tesla Model 3",
-    "sub": "2019–2021 · AWD",
-    "score": 0,
-    "flipScore": 50,
-    "snittPris": 237032,
-    "minPris": 219532,
-    "maxPris": 254532,
-    "snittDager": 114,
-    "antallAnnonser": 4,
-    "prisEndring": 0,
-    "prisData": [
-      329000,
-      329000,
-      329000,
-      329000,
-      329450,
-      329300,
-      329000,
-      329000,
-      356303,
-      356303,
-      368203,
-      368203,
-      368203,
-      368203,
-      407405,
-      407405,
-      407405,
-      407405,
-      407405,
-      407405,
-      407405,
-      407405,
-      407405,
-      330969,
-      330969,
-      330969,
-      330969,
-      284685
-    ],
-    "volum": [
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4
-    ],
-    "tags": [
-      {
-        "t": "Under bucket",
-        "c": "g"
-      },
-      {
-        "t": "Sterk medianmargin",
-        "c": "g"
-      },
-      {
-        "t": "Mange under p25",
-        "c": "g"
-      }
-    ],
-    "ai": "Tesla Model 3 — 4 annonser funnet.",
-    "avgBucketMedianPrivate": 284532,
-    "avgBucketMedianDealer": 299000,
-    "avgBucketP25Private": 277032,
-    "avgBucketP75Private": 292032,
-    "avgLowballTarget": 225180,
-    "avgLowballMargin": 59352,
-    "avgMedianMargin": 25182,
-    "avgCompCount": 6,
-    "avgCompSpreadPct": 10,
-    "bucketCoverage": 2,
-    "bucketDealerCoverage": 2,
-    "priceToBucketPct": 83,
-    "underBucketShare": 100,
-    "p25DealShare": 100,
-    "topCompConfidence": "high",
-    "confidenceBreakdown": {
-      "high": 2
-    },
-    "primaryValuationSource": "comps_private_min",
-    "valuationBreakdown": {
-      "comps_private_min": 2
-    },
-    "sellerMix": {
-      "unknown": 3,
-      "private_likely": 1
-    },
-    "analysisBaseCount": 2,
-    "cohortFilteredCount": 2,
-    "bestDealScore": 65,
-    "bestMargin": 18760,
-    "faktorer": [
-      {
-        "l": "Etterspørsel",
-        "v": 5,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Prismargin",
-        "v": 37,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Likviditet",
-        "v": 60,
-        "c": "#1f5fa6"
-      },
-      {
-        "l": "Batteririsiko",
-        "v": 52,
+        "v": 20,
         "c": "#e8a020"
       }
     ]
@@ -1357,256 +3792,19 @@
   {
     "id": "volkswagen",
     "merke": "volkswagen",
-    "navn": "Volkswagen ID.4 Pro",
-    "sub": "2022–2022 · 77kWh 204hk",
-    "score": 70,
-    "flipScore": 48,
-    "snittPris": 269532,
-    "minPris": 269532,
-    "maxPris": 269532,
-    "snittDager": 225,
-    "antallAnnonser": 1,
-    "prisEndring": -49425,
-    "prisData": [
-      454000,
-      454000,
-      454000,
-      454000,
-      299532,
-      379266,
-      379266,
-      379266,
-      379266,
-      379266,
-      379266,
-      379266,
-      379266,
-      379266,
-      299532,
-      299532,
-      299532,
-      299532,
-      299532,
-      299532,
-      299532,
-      299532,
-      299532,
-      299532,
-      428900,
-      354450,
-      359000,
-      359000,
-      354450,
-      354450,
-      339633,
-      339633,
-      379475
-    ],
-    "volum": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-    ],
-    "tags": [
-      {
-        "t": "God margin",
-        "c": "g"
-      },
-      {
-        "t": "Lavt volum",
-        "c": "a"
-      },
-      {
-        "t": "Pris ned",
-        "c": "g"
-      },
-      {
-        "t": "Sterk medianmargin",
-        "c": "g"
-      }
-    ],
-    "ai": "VW ID.4 Pro 2022 med 67k km til 269.5k. Rimelig pris. Tilsvarende selges for 280-290k privat. Moderat margin.",
-    "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": 379400,
-    "avgBucketP25Private": null,
-    "avgBucketP75Private": null,
-    "avgLowballTarget": 250665,
-    "avgLowballMargin": 128735,
-    "avgMedianMargin": 109868,
-    "avgCompCount": 0,
-    "avgCompSpreadPct": null,
-    "bucketCoverage": 0,
-    "bucketDealerCoverage": 1,
-    "priceToBucketPct": null,
-    "underBucketShare": 100,
-    "p25DealShare": 0,
-    "topCompConfidence": "low",
-    "confidenceBreakdown": {
-      "low": 1
-    },
-    "primaryValuationSource": "bucket_dealer",
-    "valuationBreakdown": {
-      "bucket_dealer": 1
-    },
-    "sellerMix": {
-      "unknown": 1
-    },
-    "analysisBaseCount": 1,
-    "cohortFilteredCount": 0,
-    "bestDealScore": 48,
-    "bestMargin": 99323,
-    "faktorer": [
-      {
-        "l": "Etterspørsel",
-        "v": 75,
-        "c": "#3d9960"
-      },
-      {
-        "l": "Prismargin",
-        "v": 100,
-        "c": "#3d9960"
-      },
-      {
-        "l": "Likviditet",
-        "v": 15,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Batteririsiko",
-        "v": 68,
-        "c": "#3d9960"
-      }
-    ]
-  },
-  {
-    "id": "volkswagen",
-    "merke": "volkswagen",
-    "navn": "Volkswagen ID.4 2021",
-    "sub": "2021–2021 · ∙ 43 500 km ∙ El ∙ 495 km rekkevidde",
-    "score": 80,
-    "flipScore": 45,
-    "snittPris": 239000,
-    "minPris": 239000,
-    "maxPris": 239000,
-    "snittDager": 237,
-    "antallAnnonser": 1,
-    "prisEndring": 0,
-    "prisData": [
-      239000
-    ],
-    "volum": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1
-    ],
-    "tags": [
-      {
-        "t": "God margin",
-        "c": "g"
-      },
-      {
-        "t": "Lavt volum",
-        "c": "a"
-      },
-      {
-        "t": "Høy score",
-        "c": "g"
-      },
-      {
-        "t": "Sterk medianmargin",
-        "c": "g"
-      }
-    ],
-    "ai": "Volkswagen ID.4 2021 med bare 43 500 km til 239 000 kr. Dette er en svært god pris for en populær el-SUV med lav km. Privatsalg, ingen større reparasjoner. Stor potensiell margin.",
-    "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": 349900,
-    "avgBucketP25Private": null,
-    "avgBucketP75Private": null,
-    "avgLowballTarget": 222270,
-    "avgLowballMargin": 127630,
-    "avgMedianMargin": 110900,
-    "avgCompCount": 0,
-    "avgCompSpreadPct": null,
-    "bucketCoverage": 0,
-    "bucketDealerCoverage": 1,
-    "priceToBucketPct": null,
-    "underBucketShare": 100,
-    "p25DealShare": 0,
-    "topCompConfidence": "low",
-    "confidenceBreakdown": {
-      "low": 1
-    },
-    "primaryValuationSource": "bucket_dealer",
-    "valuationBreakdown": {
-      "bucket_dealer": 1
-    },
-    "sellerMix": {
-      "unknown": 1
-    },
-    "analysisBaseCount": 1,
-    "cohortFilteredCount": 0,
-    "bestDealScore": 45,
-    "bestMargin": 97335,
-    "faktorer": [
-      {
-        "l": "Etterspørsel",
-        "v": 85,
-        "c": "#3d9960"
-      },
-      {
-        "l": "Prismargin",
-        "v": 100,
-        "c": "#3d9960"
-      },
-      {
-        "l": "Likviditet",
-        "v": 15,
-        "c": "#e8a020"
-      },
-      {
-        "l": "Batteririsiko",
-        "v": 60,
-        "c": "#3d9960"
-      }
-    ]
-  },
-  {
-    "id": "volkswagen",
-    "merke": "volkswagen",
-    "navn": "Volkswagen ID.4 77kWh",
-    "sub": "2021–2021 · 204hk Business",
+    "navn": "Volkswagen Golf-Serie E-GOLF",
+    "sub": "2019–2019 · 0KW",
     "score": 0,
-    "flipScore": 35,
-    "snittPris": 279000,
-    "minPris": 279000,
-    "maxPris": 279000,
-    "snittDager": 5,
+    "flipScore": 40,
+    "snittPris": 131147,
+    "minPris": 131147,
+    "maxPris": 131147,
+    "snittDager": 37,
     "antallAnnonser": 1,
     "prisEndring": 0,
     "prisData": [
-      279000,
-      279000,
-      279000,
-      279000,
-      279000
+      131147,
+      131147
     ],
     "volum": [
       1,
@@ -1624,48 +3822,40 @@
     ],
     "tags": [
       {
-        "t": "God margin",
-        "c": "g"
-      },
-      {
         "t": "Lavt volum",
         "c": "a"
-      },
-      {
-        "t": "Sterk medianmargin",
-        "c": "g"
       }
     ],
-    "ai": "Volkswagen ID.4 77kWh — 1 annonser funnet.",
+    "ai": "Volkswagen Golf-Serie E-GOLF — 1 annonser funnet.",
     "avgBucketMedianPrivate": null,
-    "avgBucketMedianDealer": 349900,
+    "avgBucketMedianDealer": null,
     "avgBucketP25Private": null,
     "avgBucketP75Private": null,
-    "avgLowballTarget": 265050,
-    "avgLowballMargin": 84850,
-    "avgMedianMargin": 70900,
+    "avgLowballTarget": 123278,
+    "avgLowballMargin": -123278,
+    "avgMedianMargin": null,
     "avgCompCount": 0,
     "avgCompSpreadPct": null,
     "bucketCoverage": 0,
-    "bucketDealerCoverage": 1,
+    "bucketDealerCoverage": 0,
     "priceToBucketPct": null,
-    "underBucketShare": 100,
+    "underBucketShare": 0,
     "p25DealShare": 0,
     "topCompConfidence": "low",
     "confidenceBreakdown": {
       "low": 1
     },
-    "primaryValuationSource": "bucket_dealer",
+    "primaryValuationSource": "naive_fallback",
     "valuationBreakdown": {
-      "bucket_dealer": 1
+      "naive_fallback": 1
     },
     "sellerMix": {
-      "unknown": 1
+      "private": 1
     },
     "analysisBaseCount": 1,
     "cohortFilteredCount": 0,
-    "bestDealScore": 35,
-    "bestMargin": 63355,
+    "bestDealScore": 40,
+    "bestMargin": 12127,
     "faktorer": [
       {
         "l": "Etterspørsel",
@@ -1674,8 +3864,8 @@
       },
       {
         "l": "Prismargin",
-        "v": 100,
-        "c": "#3d9960"
+        "v": 46,
+        "c": "#e8a020"
       },
       {
         "l": "Likviditet",
@@ -1684,8 +3874,8 @@
       },
       {
         "l": "Batteririsiko",
-        "v": 60,
-        "c": "#3d9960"
+        "v": 44,
+        "c": "#e8a020"
       }
     ]
   }
